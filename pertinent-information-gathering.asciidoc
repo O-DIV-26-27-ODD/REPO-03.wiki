@@ -1,0 +1,33 @@
+.Table 1: Information Collected by various sources
+[cols="1,3,3,5,4"]
+|===
+.2+^.^|*Sl. No.* 2+^|*Components or Parts used* .2+^.^|*Mechanism / Working Principle Identified* .2+^.^|*Links*
+^|*Electronics* ^|*Mechanical*
+
+|1
+|Arduino Mega 2560 + Raspberry Pi/PC (runs Stockfish engine)
+|Chessboard (8x8) with pieces having magnets at the base
+|The Raspberry Pi/PC runs the Stockfish engine to choose the best move. It sends the move (e.g. e2e4) to the Arduino, which controls all motors and sensors.
+|https://docs.arduino.cc/hardware/mega-2560/[Arduino Mega 2560] +
+https://stockfishchess.org/[Stockfish]
+
+|2
+|NEMA 17 stepper motors + A4988 drivers
+|CoreXY gantry (belts, pulleys, linear rods)
+|The driver sends step pulses to the steppers. They rotate the belts, which move the carriage to any square on the board in X and Y.
+|https://www.pololu.com/product/1182[A4988 driver] +
+https://corexy.com/theory.html[CoreXY theory]
+
+|3
+|Reed switches / Hall effect sensors (A3144) under each square
+|Board frame with 8x8 sensor grid
+|A piece's magnet triggers the sensor below it. The Arduino scans the grid to detect the human player's move.
+|https://en.wikipedia.org/wiki/Hall_effect_sensor[Hall effect sensor]
+
+|4
+|Electromagnet + MOSFET driver (or servo)
+|Magnet holder with servo-driven Z-axis lift
+|The MOSFET switches the electromagnet on to grab a piece. The carriage drags it to the target square, then the magnet turns off to release it.
+|https://en.wikipedia.org/wiki/Electromagnet[Electromagnet] +
+https://docs.arduino.cc/learn/electronics/servo-motors/[Servo motors]
+|===
