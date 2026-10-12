@@ -6,7 +6,7 @@
 |2 |Member 2 |Samruddhi Kadimdiwan |1518 |01FE26BEC022 |01fe26bec022@kletech.ac.in
 |3 |Member 3 |Anujkrishna Kalal |1527 |01FE26BEC033|01fe26bec033@kletech.ac.in
 |4 |Member 4 |Gajula Shrishant |1562 |01FE26BEC058 |01fe26bec058@kletech.ac.in
-|5 |Member 5 |Prajwal Gayakawad |1565 |01FE26BEC065 |01fe26bec070@kletech.ac.in
+|5 |Member 5 |Prajwal Gayakawad |1565 |01FE26BEC070 |01fe26bec070@kletech.ac.in
 |===
 ```
 
