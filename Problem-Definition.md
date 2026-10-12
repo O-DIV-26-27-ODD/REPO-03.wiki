@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>Problem Definition</span></h1><h2><span>Table 1.1 – Question and Answers</span></h2>
+<!--StartFragment--><html><head></head><body><h2><span>Table 1.1 – Question and Answers</span></h2>
 No. | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What is the budget? | Under ₹10,000 |   |   | ✓
