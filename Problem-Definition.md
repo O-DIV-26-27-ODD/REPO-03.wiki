@@ -53,7 +53,7 @@
 </table>
 <p>Problem Definition - 1.1 
    Design a Smart Chess Bot which should provide smooth movement of chess pieces without collisions and minimal time lag between player turns, whose components should be easily replaced if diagnosed with faults or damages, whose lifespan should be at least 3 years and should remember the game history.</p>
-<h4>Table 1.4 - Identifying Constraints</h4>
+<h4>Table 1.3 - Identifying Constraints</h4>
 <table>
   <thead>
     <tr>
@@ -77,7 +77,7 @@
 </table>
 <p>Problem definition 1.2 - Design a Smart Chess Bot which should provide smooth movement of chess pieces without collisions and minimal time lag between player turns, whose components should be easily replaced if diagnosed with faults or damages, whose lifespan should be at least 3 years, should remember the game history and whose software should be updateable. The smart chess bot model dimensions should be 1.5ft*1.5ft, colour of board be black and white, material of pieces be acrylic or resin or plastic. Main component should be ESP32, 1 year warranty and 3 year lifespan at least.It can run only for an hour at a time consuming 5W per game, needs wifi or bluetooth or ethernet connection and produces sound while movement of chess pieces.</p>
 
-<h5>Table 1.3 - Identifying Functions</h5>
+<h5>Table 1.4 - Identifying Functions</h5>
 <table>
   <thead>
     <tr>
