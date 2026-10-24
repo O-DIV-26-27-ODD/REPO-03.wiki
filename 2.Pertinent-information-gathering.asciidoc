@@ -30,7 +30,31 @@ https://corexy.com/theory.html[CoreXY theory]
 |The MOSFET switches the electromagnet on to grab a piece. The carriage drags it to the target square, then the magnet turns off to release it.
 |https://en.wikipedia.org/wiki/Electromagnet[Electromagnet] +
 https://docs.arduino.cc/learn/electronics/servo-motors/[Servo motors]
+
 |===
+## Working Principle of Rack and Pinion Mechanism
+
+A rack and pinion mechanism is a mechanical system that converts rotary motion into linear motion. It consists of two main components: a circular gear called the pinion and a straight toothed bar called the rack.
+
+### Working
+
+1. **Pinion Gear:** The pinion is a circular gear connected to a motor. When the motor rotates, the pinion rotates along with it.
+2. **Rack:** The rack is a straight toothed bar that meshes with the pinion gear.
+3. **Motion Conversion:** As the pinion rotates, its teeth engage with the rack's teeth, causing the rack to move in a straight line.
+4. **Direction Control:** Reversing the direction of the motor reverses the direction of the rack's linear movement.
+
+### Application in Smart Chess Bot
+
+In our Smart Chess Bot, the rack and pinion mechanism can be used to move the chess-piece-handling assembly along a straight path.
+
+- The motor rotates the pinion gear.
+- The pinion moves the rack forward or backward.
+- This movement helps position the mechanism over the required chessboard square.
+- By combining two perpendicular linear-motion axes (X-axis and Y-axis), the system can move the assembly to different positions on the chessboard.
+
+
+
+
 
 .References
 [cols="1,3,4,5"]
@@ -44,5 +68,7 @@ https://docs.arduino.cc/learn/electronics/servo-motors/[Servo motors]
 |5 |CoreXY.com |CoreXY belt mechanism |https://corexy.com/theory.html
 |6 |Stockfish |Chess engine |https://stockfishchess.org/
 |7 |python-chess docs |Move generation and board logic in Python |https://python-chess.readthedocs.io/
-|8 |YouTube |Chess robot builds (add your video links here) |https://www.youtube.com/
+|8 |YouTube |Chess robot builds  |https://www.youtube.com/
+|9| youtube|Rack and Pinion Mechanism Demonstration on YouTube](https://www.youtube.com/watch?v=xgpM_NkkRZc)
+
 |===
