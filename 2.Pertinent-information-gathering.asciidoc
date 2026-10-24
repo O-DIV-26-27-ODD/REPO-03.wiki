@@ -57,7 +57,7 @@ In our Smart Chess Bot, the rack and pinion mechanism can be used to move the ch
 
 
 .References
-[cols="1,3,4,5,7"]
+[cols="1,3,4,5"]
 |===
 ^|*Sl. No.* ^|*Source* ^|*Topic referred* ^|*Link*
 
@@ -69,6 +69,6 @@ In our Smart Chess Bot, the rack and pinion mechanism can be used to move the ch
 |6 |Stockfish |Chess engine |https://stockfishchess.org/
 |7 |python-chess docs |Move generation and board logic in Python |https://python-chess.readthedocs.io/
 |8 |YouTube |Chess robot builds  |https://www.youtube.com/
-|9| youtube|Rack and Pinion Mechanism Demonstration on YouTube](https://www.youtube.com/watch?v=xgpM_NkkRZc)
+|9| youtube|Rack and Pinion Mechanism Demonstration on YouTube|https://www.youtube.com/watch?v=xgpM_NkkRZc/
 
 |===
