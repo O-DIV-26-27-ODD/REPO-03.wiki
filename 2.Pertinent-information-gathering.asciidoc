@@ -57,7 +57,7 @@ In our Smart Chess Bot, the rack and pinion mechanism can be used to move the ch
 
 
 .References
-[cols="1,3,4,5"]
+[cols="1,3,4,5,7"]
 |===
 ^|*Sl. No.* ^|*Source* ^|*Topic referred* ^|*Link*
 
